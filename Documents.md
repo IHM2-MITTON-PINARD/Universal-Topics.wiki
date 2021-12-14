@@ -7,3 +7,7 @@
 ***
 
 ### [Modèle de l'utilisateur cible de l'application](https://github.com/IHM2-MITTON-PINARD/Universal-Topics/tree/docs/MODELE_UTILISATEUR_CIBLE.pdf)
+
+***
+
+### [Modèle de tâches de l'interface](https://github.com/IHM2-MITTON-PINARD/Universal-Topics/blob/docs/HTA%20ihm.pdf)
